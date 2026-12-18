@@ -1,8 +1,8 @@
 // Made-up fixture code for PR Intelligence manual checks.
 
-/** Sends the user on after they sign in. */
-export const redirectAfterSignIn = (): void => {
+/** Sends the shopper on after checkout. */
+export const redirectAfterCheckout = (): void => {
   const next = new URLSearchParams(window.location.search).get('next')
-  console.debug('sign-in complete', { next })
+  console.debug('checkout complete', { next })
   window.location.href = '/dashboard'
 }
