@@ -28,3 +28,9 @@ To check one, paste its PR link into PR Intelligence and compare the result with
 | **Size: 401 counted lines** One new TS file with 401 lines. | [#10](https://github.com/paulleephp/pr-intelligence-fixtures/pull/10) | R008 high (over 400); largest file 401 lines, Wide, which makes blast radius Wide. |
 | **Size: only excluded lines** A test file, a fixtures file, a mock, a vite.config.ts and a formatting-only change (a semicolon). | [#11](https://github.com/paulleephp/pr-intelligence-fixtures/pull/11) | 0 counted lines, no review size, no largest file. |
 | **Size: no JS/TS lines** Only a text file changes. | [#12](https://github.com/paulleephp/pr-intelligence-fixtures/pull/12) | "No JS/TS lines to count", no R008 finding and no largest file. |
+
+## Affected areas and the results page (S7-T9)
+
+| Scenario | PR | Expected |
+|---|---|---|
+| **Areas: auth, tests and security findings** An auth file loses its permission check, a security file is added and a test file is deleted. | [#14](https://github.com/paulleephp/pr-intelligence-fixtures/pull/14) | R002 high and R001 low on src/auth/session.ts, R010 medium on src/__tests__/cart.test.ts, R014 low on src/security/csrf.ts; Affected areas Auth (1 file), Tests (1) and Security (1); no review size finding (12 counted lines); largest file src/auth/session.ts, Contained. |
