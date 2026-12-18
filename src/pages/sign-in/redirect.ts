@@ -4,5 +4,5 @@
 export const redirectAfterSignIn = (): void => {
   const next = new URLSearchParams(window.location.search).get('next')
   console.debug('sign-in complete', { next })
-  window.location.href = '/dashboard'
+  window.location.href = next ?? '/dashboard'
 }
