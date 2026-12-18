@@ -1,6 +1,6 @@
 {
   "name": "pr-fixtures-shop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "A tiny made-up shop app, used only as fixture PRs for PR Intelligence.",
   "type": "module",
