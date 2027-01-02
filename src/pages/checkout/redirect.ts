@@ -4,5 +4,5 @@
 export const redirectAfterCheckout = (): void => {
   const next = new URLSearchParams(window.location.search).get('next')
   console.debug('checkout complete', { next })
-  window.location.href = '/dashboard'
+  window.location.href = next ?? '/dashboard'
 }
